@@ -34,6 +34,7 @@
 | 快捷键       | [Shortkeys](https://www.shortkeys.app)，给没有快捷键的菜单功能增加一个快捷键。 | [🟠](https://addons.mozilla.org/en-US/firefox/addon/shortkeys/) [🟢](https://chrome.google.com/webstore/detail/shortkeys-custom-keyboard/logpjaacgmcbpdkdchjiaagddngobkck) |
 | 访问限制     | [LeechBlock NG](https://www.proginosko.com/leechblock/)，限制访问一些网站，还有时段，适合工作时使用。 | [🟠](https://addons.mozilla.org/zh-CN/firefox/addon/leechblock-ng/) [🟢](https://chrome.google.com/webstore/detail/leechblock-ng/blaaajhemilngeeffpbfkdjjoefldkok) [🔵](https://microsoftedge.microsoft.com/addons/detail/leechblock-ng/hnncfhodpmpjchmmcnimoimkcojdmfhl) |
 |              |                                                              |                                                              |
+| 求职自动填表 | [AI Job Copilot by Tivrin](https://tivrin.com/extension)，一键自动填写 Workday、Greenhouse、Lever、Ashby 与企业官网招聘表单，并提供 ATS 简历匹配评分。 | [🟢](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) [🌐](https://tivrin.com/extension) |
 
 
 
