@@ -185,6 +185,7 @@
 | 打开多个链接 | [Open Multiple URLs](https://github.com/htrinter/Open-Multiple-URLs)，但更推荐用网站 [openmultipleurl.com](http://openmultipleurl.com) 来打开。 | [🟠](https://addons.mozilla.org/de/firefox/addon/open-multiple-urls/) [🟢](https://chrome.google.com/webstore/detail/open-multiple-urls/oifijhaokejakekmnjmphonojcfkpbbh) |
 | 网址复制乱码 | 复制网址变成乱码的问题，可以故意少复制一个字符，比如 http 少复制 h。 | ---                                                          |
 | 键盘快捷键   | [Surfingkeys](https://github.com/brookhong/Surfingkeys)，通过 **Vim** 风格的键盘操作来控制浏览器。 | [🟠](https://addons.mozilla.org/zh-CN/firefox/addon/surfingkeys_ff/) [🟢](https://chrome.google.com/webstore/detail/surfingkeys/gfbliohnnapiefjpjlpjnehglfpaknnc) [🔵](https://microsoftedge.microsoft.com/addons/detail/surfingkeys/kgnghhfkloifoabeaobjkgagcecbnppg) |
+| 表情回应     | [Emojery](https://emojery.app)，在 GitHub、YouTube、Reddit、Amazon 等网站的点赞按钮旁加上 600+ 个 emoji 表情回应，无广告、无追踪，计数公开可复核。开源。 | [🟠](https://addons.mozilla.org/firefox/addon/emojery/) [🟢](https://chromewebstore.google.com/detail/emojery/nlkebphkgappggophjobchogdmdiaajd) [🔵](https://microsoftedge.microsoft.com/addons/detail/emojery/jbmbhihbhpnidhfmepifgkeblikjdpcp) |
 |              |                                                              |                                                              |
 |              |                                                              |                                                              |
 
