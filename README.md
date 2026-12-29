@@ -33,6 +33,7 @@
 | 电子书       | 用软件更好，Windows 用 [京东读书](https://cread.jd.com/custom/custom_pcDownload.action)，Mac 用 [Cleanview X](https://apps.apple.com/us/app/clearview-x/id1557106464)。 | [💻](https://www.runningcheese.com/c07) [🍎](https://www.runningcheese.com/c08) |
 | 快捷键       | [Shortkeys](https://www.shortkeys.app)，给没有快捷键的菜单功能增加一个快捷键。 | [🟠](https://addons.mozilla.org/en-US/firefox/addon/shortkeys/) [🟢](https://chrome.google.com/webstore/detail/shortkeys-custom-keyboard/logpjaacgmcbpdkdchjiaagddngobkck) |
 | 访问限制     | [LeechBlock NG](https://www.proginosko.com/leechblock/)，限制访问一些网站，还有时段，适合工作时使用。 | [🟠](https://addons.mozilla.org/zh-CN/firefox/addon/leechblock-ng/) [🟢](https://chrome.google.com/webstore/detail/leechblock-ng/blaaajhemilngeeffpbfkdjjoefldkok) [🔵](https://microsoftedge.microsoft.com/addons/detail/leechblock-ng/hnncfhodpmpjchmmcnimoimkcojdmfhl) |
+| 跨境财税对账 | [Coupang Purchase & VAT Receipt Reconciler](https://coupang.metamirror.club/?utm_source=github&utm_medium=directory&utm_campaign=runningcheese_awesome_extensions_20261229)，本地浏览器端解析 Coupang 订单与拆分配送收据，一键导出韩国 10% VAT 报税对账 Excel/CSV，数据全程不出设备。 | [🟢](https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb?utm_source=github&utm_medium=directory&utm_campaign=runningcheese_awesome_extensions_20261229) |
 |              |                                                              |                                                              |
 
 
